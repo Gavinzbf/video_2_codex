@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Video Storyboard"
+  short_description: "Product storyboard workflow"
+  default_prompt: "Use $product-video-storyboard to turn product references into a stable product consistency board, UGC storyboard, and Seedance 2.0 prompt."

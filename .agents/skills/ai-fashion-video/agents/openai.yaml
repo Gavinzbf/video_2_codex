@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Fashion Video"
+  short_description: "生成服装一致性参考图、人物穿搭四视图和九宫格分镜工作流"
+  default_prompt: "Use $ai-fashion-video to turn clothing product references into consistency boards, outfit turnarounds, and a 3x3 fashion storyboard."

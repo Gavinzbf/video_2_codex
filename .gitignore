@@ -1,0 +1,7 @@
+/.env
+/.lark-tables.json
+/output/
+/outputs/
+/prompts/
+__pycache__/
+*.py[cod]
